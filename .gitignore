@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+outputs/
+
+inputs/*
+!inputs/visualization/
+inputs/visualization/*
+!inputs/visualization/riversp_nodes_20231022.csv

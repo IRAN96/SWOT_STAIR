@@ -1,0 +1,7 @@
+# Versions of the existing rs3 environment used for the local real-data demo.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.1
+xarray==2025.10.1
+h5py==3.15.1
+h5netcdf==1.7.3
