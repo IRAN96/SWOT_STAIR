@@ -1,7 +1,11 @@
 # SWOT STAIR
 
-V7.2 phase-unwrapping correction for raw SWOT L2 HR PIXC.
-The demo uses one **2023-10-22 / 100R** granule.
+This repository contains the official implementation of STAIR, a topology-aware framework for identifying and correcting phase ambiguity errors in SWOT inland water observations.
+
+The associated paper has been accepted for publication in **Geophysical Research Letters (GRL)**.
+
+## Citation
+Xu, Y., Tang, G., Liu, B., Ye, T., Frappart, F., & Yang, H. (in press). Topology-Aware Correction of Phase Ambiguity Errors in SWOT Inland Water Elevations: Insights from the Three Gorges Reservoir. Geophysical Research Letters.
 
 ## Setup
 
@@ -23,6 +27,7 @@ interpreter explicitly:
 Use the same interpreter to install dependencies and select its kernel in the notebook.
 
 ## Demo input download
+The demo uses one **2023-10-22 / 100R** granule.
 
 Download the [original Demo NC file](https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_PIXC_D/SWOT_L2_HR_PIXC_005_284_100R_20231022T193007_20231022T193019_PGD0_01.nc)
 from NASA PO.DAAC (about 500 MB). A free NASA Earthdata account and login are
